@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 20,
+    "color": "Blue",
+    "weight": "20g",
+    "usableLife": "1 day (single-use)",
+    "usableFor": "Cold drinks only",
+    "image": "https://via.placeholder.com/150?text=Aquafina"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 35,
+    "color": "Transparent",
+    "weight": "30g",
+    "usableLife": "2-3 days (refillable)",
+    "usableFor": "Cold drinks only",
+    "image": "https://via.placeholder.com/150?text=Kinley"
+  },
+  {
+    "id": 3,
+    "brand": "Mum",
+    "capacity": "1.5L",
+    "material": "Plastic",
+    "price": 50,
+    "color": "Green",
+    "weight": "40g",
+    "usableLife": "3-5 days (refillable)",
+    "usableFor": "Cold drinks only",
+    "image": "https://via.placeholder.com/150?text=Mum"
+  },
+  {
+    "id": 4,
+    "brand": "Fresh",
+    "capacity": "2L",
+    "material": "Plastic",
+    "price": 70,
+    "color": "White",
+    "weight": "50g",
+    "usableLife": "1 week (refillable)",
+    "usableFor": "Cold drinks only",
+    "image": "https://via.placeholder.com/150?text=Fresh"
+  },
+  {
+    "id": 5,
+    "brand": "Hydro Flask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "price": 1200,
+    "color": "Black",
+    "weight": "350g",
+    "usableLife": "5+ years (durable)",
+    "usableFor": "Hot & Cold drinks",
+    "image": "https://via.placeholder.com/150?text=Hydro+Flask"
+  }
+]
